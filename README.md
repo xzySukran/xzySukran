@@ -7,7 +7,7 @@ Saya merancang sistem dengan merangkai teknologi yang sudah matang (library, lay
 ## Pendekatan
 
 - Alur komponen dan komunikasi sistem ditulis sebelum kode.
-- Komponen yang sudah teruji dipakai ulang; yang saya bangun adalah integrasinya.
+- Komponen yang sudah teruji dipakai ulang yang saya bangun adalah integrasinya.
 - Deploy diotomatisasi dan diusahakan berjalan di infrastruktur gratis.
 - Proyek dibuka sebagai open source bila memungkinkan.
 
