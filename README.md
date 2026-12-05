@@ -7,7 +7,7 @@ Saya merancang sistem dengan merangkai teknologi yang sudah matang (library, lay
 ## Pendekatan
 
 - Alur komponen dan komunikasi sistem ditulis sebelum kode.
-- Komponen yang sudah teruji dipakai ulang yang saya bangun adalah integrasinya.
+- Komponen yang sudah teruji dipakai ulang. Yang saya bangun adalah integrasinya.
 - Deploy diotomatisasi dan diusahakan berjalan di infrastruktur gratis.
 - Proyek dibuka sebagai open source bila memungkinkan.
 
@@ -37,4 +37,5 @@ Mengembangkan ide dan sistem baru dari rangkaian teknologi yang sudah ada, dari 
 
 ## Kontak
 
-Instagram: [@mhd.sukran_](https://instagram.com/mhd.sukran_)
+[![Instagram](https://img.shields.io/badge/Instagram-%40mhd.sukran__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mhd.sukran_)
+[![Email](https://img.shields.io/badge/Email-mhdsukran8%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhdsukran8@gmail.com)
