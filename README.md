@@ -33,7 +33,7 @@ Saya merancang sistem dengan merangkai teknologi yang sudah matang (library, lay
 
 ## Saat ini
 
-Mengembangkan plan berbayar Telegram Bot Platform (Heroku dan PostgreSQL) serta mengujinya di beberapa penyedia hosting gratis.
+Mengembangkan ide dan sistem baru dari rangkaian teknologi yang sudah ada, dari rancangan arsitektur sampai siap dipakai.
 
 ## Kontak
 
