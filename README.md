@@ -37,5 +37,5 @@ Mengembangkan ide dan sistem baru dari rangkaian teknologi yang sudah ada, dari 
 
 ## Kontak
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40mhd.sukran__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mhd.sukran_)
-[![Email](https://img.shields.io/badge/Email-mhdsukran8%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhdsukran8@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mhd.sukran_)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhdsukran8@gmail.com)
