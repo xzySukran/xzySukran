@@ -1,0 +1,71 @@
+{
+  "width": 1200,
+  "fps": 30,
+  "duration": 6.0,
+  "colors": 256,
+  "dither": "none",
+  "clip_to_base_alpha": false,
+  "max_size_mb": 2.0,
+  "reveals": [
+    {
+      "id": "dim",
+      "axis": "x",
+      "start": 0.8,
+      "end": 1.5,
+      "exit": {
+        "start": 5.3,
+        "end": 5.9
+      }
+    },
+    {
+      "id": "drawing",
+      "axis": "x",
+      "start": 1.0,
+      "end": 2.6,
+      "exit": {
+        "start": 5.3,
+        "end": 5.9
+      }
+    }
+  ],
+  "layers": [
+    {
+      "id": "name",
+      "enter": {
+        "start": 0.1,
+        "end": 0.9,
+        "from": [
+          -36,
+          0
+        ]
+      },
+      "exit": {
+        "start": 5.3,
+        "end": 5.9,
+        "to": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "titleblock",
+      "enter": {
+        "start": 2.4,
+        "end": 3.1,
+        "from": [
+          0,
+          18
+        ]
+      },
+      "exit": {
+        "start": 5.3,
+        "end": 5.9,
+        "to": [
+          0,
+          8
+        ]
+      }
+    }
+  ]
+}
