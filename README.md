@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Muhammad Sukran</b> — Solutions Architect &amp; Software Engineer<br>
-  Python · JavaScript · Kotlin · ESP32 / IoT · Docker · Terraform · Oracle Cloud
+  Python · JavaScript · React.js · Vue.js · ( PHP ) · Kotlin · ESP32 / IoT · Docker · Terraform · Oracle Cloud 
 </p>
 
 <p align="center">
