@@ -9,7 +9,7 @@ Saya merancang sistem dengan merangkai teknologi yang sudah matang (library, lay
 - Alur komponen dan komunikasi sistem ditulis sebelum kode.
 - Komponen yang sudah teruji dipakai ulang. Yang saya bangun adalah integrasinya.
 - Deploy diotomatisasi dan diusahakan berjalan di infrastruktur gratis.
-- Proyek dibuka sebagai open source bila memungkinkan.
+- Proyek dibuka sebagai open source.
 
 ## Proyek
 
