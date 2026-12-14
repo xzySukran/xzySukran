@@ -6,9 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="mailto:mhdsukran8@gmail.com">mhdsukran8@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/mhd.sukran_">Instagram @mhd.sukran_</a> &nbsp;·&nbsp;
-  <a href="https://discord.gg/QErN8fT9">Discord</a>
+  <a href="mailto:mhdsukran8@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="40" height="40" alt="Email"></a>
+  &nbsp;
+  <a href="https://instagram.com/mhd.sukran_" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" width="40" height="40" alt="Instagram"></a>
+  &nbsp;
+  <a href="https://discord.gg/QErN8fT9" title="Discord"><img src="https://skillicons.dev/icons?i=discord" width="40" height="40" alt="Discord"></a>
 </p>
 
 ## Tentang Saya
@@ -51,11 +53,10 @@ Mengembangkan ide dan sistem baru dari rangkaian teknologi yang sudah ada, dari 
 ## Kontak
 
 <p>
-  <a href="mailto:mhdsukran8@gmail.com" title="Email: mhdsukran8@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="56" height="56" alt="Email"></a>
+  <a href="mailto:mhdsukran8@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="56" height="56" alt="Email"></a>
   &nbsp;
-  <a href="https://instagram.com/mhd.sukran_" title="Instagram: @mhd.sukran_"><img src="https://skillicons.dev/icons?i=instagram" width="56" height="56" alt="Instagram"></a>
+  <a href="https://instagram.com/mhd.sukran_" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" width="56" height="56" alt="Instagram"></a>
   &nbsp;
-  <a href="https://discord.gg/QErN8fT9" title="Discord server"><img src="https://skillicons.dev/icons?i=discord" width="56" height="56" alt="Discord"></a>
+  <a href="https://discord.gg/QErN8fT9" title="Discord"><img src="https://skillicons.dev/icons?i=discord" width="56" height="56" alt="Discord"></a>
 </p>
 
-Email: [mhdsukran8@gmail.com](mailto:mhdsukran8@gmail.com) · Instagram: [@mhd.sukran_](https://instagram.com/mhd.sukran_) · Discord: [discord.gg/QErN8fT9](https://discord.gg/QErN8fT9)
