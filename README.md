@@ -29,7 +29,7 @@ Saya merancang sistem dengan merangkai teknologi yang sudah matang (library, lay
 | --- | --- | --- | --- |
 | [Telegram Bot Platform](https://github.com/xzySukran/telegram-bot-platform) | Platform · 2026 | Python, Hydrogram, py-tgcalls, yt-dlp, FFmpeg, Docker, Terraform | Empat bot Telegram (anti-spam, stiker, musik, file store) dalam satu server. Deploy sekali klik ke Oracle Cloud atau Back4app. Open source, lisensi AGPL-3.0. |
 | [SmartBin IoT](https://generator-penetasan.netlify.app/) | IoT · 2025 | ESP32, Firebase, web dashboard | Pemantauan volume, berat, dan status tutup tong sampah secara real-time. |
-| [Transfer File Antar Perangkat](https://transferfiledevice.netlify.app/) | Web · 2026 | WebRTC, JavaScript | Kirim file langsung antarbrowser tanpa akun dan tanpa server penyimpanan. |
+| [Transfer File Antar Perangkat](https://transeffile.pages.dev) | Web · 2026 | WebRTC, JavaScript | Kirim file langsung antarbrowser tanpa akun dan tanpa server penyimpanan. |
 | [Sistem E-ticketing](https://userinterfacekanwil.netlify.app/) | Web · 2025 | HTML, CSS, JavaScript | Prototype layanan berkas besuk Rutan Kelas I Pekanbaru. |
 | [Test Speed 2](https://github.com/muhammadsukran/Apk-TestSpeed2) | Android · 2024 | Kotlin, Android, Node.js, Socket.IO | Ping, baterai, dan FPS dalam satu layar, dengan pembersih proses latar belakang. |
 | [Tracking IP](https://github.com/xzySukran/Tracking-IP) | Security · 2024 | Python, ipinfo.io API, Bash | Tool OSINT baris perintah untuk geolokasi alamat IP publik. |
