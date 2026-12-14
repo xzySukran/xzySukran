@@ -2,7 +2,7 @@
 
 Solutions Architect dan Software Engineer.
 
-Saya merancang sistem dengan merangkai teknologi yang sudah matang (library, layanan cloud, perangkat IoT) menjadi produk yang utuh dan mudah dipasang. Fokus saya ada pada arsitektur dan sambungan antarkomponen: bagaimana data mengalir, bagaimana setiap bagian berkomunikasi, dan bagaimana semuanya bisa di-deploy dengan biaya serendah mungkin.
+Saya merancang sistem dengan merangkai teknologi yang sudah matang (library, layanan cloud, perangkat IoT) menjadi produk yang utuh dan mudah dipasang. Fokus saya ada pada arsitektur dan sambungan antarkomponen: bagaimana data mengalir, bagaimana setiap bagian berkomunikasi, dan bagaimana semuanya bisa dideploy dengan biaya serendah mungkin.
 
 ## Pendekatan
 
