@@ -10,7 +10,7 @@
   &nbsp;
   <a href="https://instagram.com/mhd.sukran_" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" width="40" height="40" alt="Instagram"></a>
   &nbsp;
-  <a href="https://discord.gg/QErN8fT9" title="Discord"><img src="https://skillicons.dev/icons?i=discord" width="40" height="40" alt="Discord"></a>
+  <a href="https://discord.com/users/1128457127611080805" title="Discord"><img src="https://skillicons.dev/icons?i=discord" width="40" height="40" alt="Discord"></a>
 </p>
 
 ## Tentang Saya
