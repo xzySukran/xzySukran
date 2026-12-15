@@ -57,6 +57,6 @@ Mengembangkan ide dan sistem baru dari rangkaian teknologi yang sudah ada, dari 
   &nbsp;
   <a href="https://instagram.com/mhd.sukran_" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" width="56" height="56" alt="Instagram"></a>
   &nbsp;
-  <a href="https://discord.gg/QErN8fT9" title="Discord"><img src="https://skillicons.dev/icons?i=discord" width="56" height="56" alt="Discord"></a>
+  <a href="https://discord.com/users/1128457127611080805" title="Discord"><img src="https://skillicons.dev/icons?i=discord" width="56" height="56" alt="Discord"></a>
 </p>
 
