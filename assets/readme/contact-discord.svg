@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="84" viewBox="0 0 280 84" role="img" aria-labelledby="t">
+<title id="t">Discord – sapa saya</title>
+<defs><pattern id="g" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#ffffff" stroke-opacity="0.07"/></pattern></defs>
+<rect x="1" y="1" width="278" height="82" rx="4" fill="#0f3b6e"/><rect x="1" y="1" width="278" height="82" rx="4" fill="url(#g)"/>
+<rect x="1" y="1" width="278" height="82" rx="4" fill="none" stroke="#eaf3ff" stroke-opacity="0.8" stroke-width="2"/>
+<rect x="5" y="5" width="270" height="74" rx="2" fill="none" stroke="#eaf3ff" stroke-opacity="0.25"/>
+<rect x="14" y="14" width="56" height="56" fill="#134a86" stroke="#eaf3ff" stroke-width="1.6"/>
+<g transform="translate(42 42)"><path d="M-14 -8 Q-14 -13 -9 -13 H9 Q14 -13 14 -8 V5 Q14 10 9 10 H-2 L-8 15 V10 H-9 Q-14 10 -14 5 Z" fill="none" stroke="#eaf3ff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="-4.5" cy="-1.5" r="2.4" fill="#eaf3ff"/><circle cx="4.5" cy="-1.5" r="2.4" fill="#eaf3ff"/></g>
+<text x="86" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="1" fill="#eaf3ff">DISCORD</text>
+<text x="86" y="62" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#ffc94d">SAPA SAYA &#8594;</text>
+<text x="264" y="24" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="11" fill="#9fd0ff">03</text>
+</svg>
