@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
-<title id="t">LensBridge – proyek terbaru</title>
+<title id="t">LensBridge – proyek unggulan</title>
 <desc id="d">Gambar teknik LensBridge: software PC Windows berbasis Rust dan Safari di iPhone tersambung ke server signaling di Cloudflare Workers untuk pairing kode dan PIN, lalu video mengalir langsung dari iPhone ke PC lewat WebRTC terenkripsi dan muncul sebagai kamera virtual.</desc>
 <defs><pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity="0.06"/></pattern>
 <pattern id="g5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#ffffff" stroke-opacity="0.13"/></pattern>
@@ -8,9 +8,9 @@
 <rect width="1200" height="360" fill="#0f3b6e"/><rect width="1200" height="360" fill="url(#g1)"/><rect width="1200" height="360" fill="url(#g5)"/>
 <rect x="16" y="16" width="1168" height="328" fill="none" stroke="#eaf3ff" stroke-opacity="0.75" stroke-width="2"/>
 <rect x="24" y="24" width="1152" height="312" fill="none" stroke="#eaf3ff" stroke-opacity="0.35"/>
-<text x="56" y="66" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" letter-spacing="1" fill="#9fd0ff">FIG. 3 — PROYEK TERBARU</text>
+<text x="56" y="66" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" letter-spacing="1" fill="#9fd0ff">FIG. 4 — PROYEK UNGGULAN</text>
 <text x="56" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="52" font-weight="900" letter-spacing="2" fill="#eaf3ff">LENSBRIDGE</text>
-<rect x="56" y="142" width="132" height="32" fill="none" stroke="#ffc94d" stroke-width="1.6"/><text x="122" y="164" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#ffc94d">BARU · v2.0</text>
+<rect x="56" y="142" width="132" height="32" fill="none" stroke="#ffc94d" stroke-width="1.6"/><text x="122" y="164" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#ffc94d">RILIS v2.0</text>
 <text x="56" y="214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" fill="#eaf3ff">Kamera iPhone/iPad jadi webcam</text>
 <text x="56" y="244" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" fill="#eaf3ff">Windows lewat Safari, tanpa aplikasi.</text>
 <text x="56" y="296" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="18" fill="#ffc94d">$ github.com/xzySukran/lensbridge</text>

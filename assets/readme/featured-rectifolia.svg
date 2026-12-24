@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Rectifolia – proyek terbaru</title>
+<desc id="d">Gambar teknik Rectifolia: foto kertas yang miring masuk ke mesin pindai di Web Worker, tepinya dipotong dan tiap barisnya diluruskan, lalu keluar sebagai PDF, Word, atau gambar. Semua langkah berjalan di browser tanpa server.</desc>
+<defs><pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity="0.06"/></pattern>
+<pattern id="g5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#ffffff" stroke-opacity="0.13"/></pattern>
+<marker id="ah" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#eaf3ff"/></marker>
+<marker id="ag" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ffc94d"/></marker></defs>
+<rect width="1200" height="360" fill="#0f3b6e"/><rect width="1200" height="360" fill="url(#g1)"/><rect width="1200" height="360" fill="url(#g5)"/>
+<rect x="16" y="16" width="1168" height="328" fill="none" stroke="#eaf3ff" stroke-opacity="0.75" stroke-width="2"/>
+<rect x="24" y="24" width="1152" height="312" fill="none" stroke="#eaf3ff" stroke-opacity="0.35"/>
+<text x="56" y="66" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" letter-spacing="1" fill="#9fd0ff">FIG. 3 — PROYEK TERBARU</text>
+<text x="56" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="52" font-weight="900" letter-spacing="2" fill="#eaf3ff">RECTIFOLIA</text>
+<rect x="56" y="142" width="132" height="32" fill="none" stroke="#ffc94d" stroke-width="1.6"/><text x="122" y="164" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#ffc94d">BARU · v1.0</text>
+<text x="56" y="214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" fill="#eaf3ff">Foto kertas miring jadi dokumen</text>
+<text x="56" y="244" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" fill="#eaf3ff">lurus, ekspor tanpa biaya.</text>
+<text x="56" y="296" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="18" fill="#ffc94d">$ rectifolia.pages.dev</text>
+<rect x="468" y="92" width="184" height="120" fill="#134a86" stroke="#eaf3ff" stroke-width="2"/><text x="484" y="120" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" fill="#9fd0ff">INPUT</text><text x="560.0" y="164" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="1" fill="#eaf3ff">FOTO</text><text x="560.0" y="192" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="18" fill="#9fd0ff">kamera · unggah</text>
+<g transform="translate(608 106) rotate(-14 13 17)"><rect width="26" height="34" fill="#0f3b6e" stroke="#ffc94d" stroke-width="2"/><path d="M5 9h16M5 15h16M5 21h16M5 27h9" stroke="#ffc94d" stroke-width="1.8"/></g>
+<rect x="700" y="92" width="232" height="120" fill="#134a86" stroke="#eaf3ff" stroke-width="2"/><text x="716" y="120" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" fill="#9fd0ff">MESIN</text><text x="816.0" y="164" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="1" fill="#eaf3ff">LURUSKAN</text><text x="816.0" y="192" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="18" fill="#9fd0ff">Web Worker</text>
+<rect x="980" y="92" width="172" height="120" fill="#134a86" stroke="#eaf3ff" stroke-width="2"/><text x="996" y="120" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" fill="#9fd0ff">OUTPUT</text><text x="1066.0" y="164" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="1" fill="#eaf3ff">SIMPAN</text><text x="1066.0" y="192" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="18" fill="#9fd0ff">PDF·DOCX·JPG</text>
+<g transform="translate(1110 106) rotate(0 13 17)"><rect width="26" height="34" fill="#0f3b6e" stroke="#ffc94d" stroke-width="2"/><path d="M5 9h16M5 15h16M5 21h16M5 27h9" stroke="#ffc94d" stroke-width="1.8"/></g>
+<line x1="656" y1="152" x2="696" y2="152" stroke="#eaf3ff" stroke-width="2.4" marker-end="url(#ah)"/>
+<line x1="936" y1="152" x2="976" y2="152" stroke="#eaf3ff" stroke-width="2.4" marker-end="url(#ah)"/>
+<text x="816" y="76" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="18" fill="#ffc94d">potong · luruskan · bersihkan</text>
+<path d="M468 228V262H1152V228" fill="none" stroke="#ffc94d" stroke-width="2.6" stroke-dasharray="8 6"/>
+<rect x="640" y="248" width="340" height="28" fill="#0f3b6e"/>
+<text x="810" y="269" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#ffc94d">semua di browser, tanpa server</text>
+<text x="468" y="318" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="18" fill="#9fd0ff">→ tanpa akun · watermark · biaya ekspor</text>
+</svg>
